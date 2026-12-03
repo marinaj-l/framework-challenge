@@ -1,0 +1,10 @@
+:root {
+    --background-color: #1B1B1E;
+
+    --font-color: #D4342D;
+    --primary-color: #4f344f;
+}
+
+.main {
+    text-align: center;
+}
